@@ -1,0 +1,23 @@
+{
+  "name": "secure-connect-communication-platform",
+  "version": "1.0.0",
+  "description": "Backend API with JWT auth, RBAC, personal notes CRUD, EventEmitter logging, and Socket.IO room chat",
+  "author": "Himanshu (2501010109)",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "chat-test": "node chatClient.js"
+  },
+  "dependencies": {
+    "bcrypt": "^5.1.1",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.1",
+    "jsonwebtoken": "^9.0.2",
+    "mongodb-memory-server": "^11.4.0",
+    "mongoose": "^8.8.0",
+    "socket.io": "^4.8.1"
+  },
+  "devDependencies": {
+    "socket.io-client": "^4.8.1"
+  }
+}
